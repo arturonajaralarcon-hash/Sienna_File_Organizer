@@ -7,7 +7,7 @@ import json
 # ==========================================
 # 1. CONFIGURACIÓN VISUAL
 # ==========================================
-st.set_page_config(page_title="SIENNA | Alpha v2.5", page_icon="▪️", layout="wide")
+st.set_page_config(page_title="SIENNA | Online Version", page_icon="▪️", layout="wide")
 
 st.markdown("""
 <style>
@@ -171,19 +171,19 @@ orden_original = list(st.session_state.maestro_carpetas.keys())
 # ==========================================
 # 3. INTERFAZ PRINCIPAL
 # ==========================================
-st.title("SIENNA | Alpha v2.5")
-st.markdown("**Sistema Integrado de Estrategia, Normativa, Nexo y Automatización.**")
-st.caption("INFRAESTRUCTURA DIGITAL FULL-STACK")
+st.title("SIENNA File Organizer | Online Version")
+st.markdown("**Generador de árbol de carpetas para comenzar proyecto.**")
+st.caption("INFRAESTRUCTURA DIGITAL")
 
 st.markdown("---")
 
 col1, col2 = st.columns(2)
-with col1: ciudad = st.text_input("UBICACION [CIUDAD]", "Escribe la ciudad...")
+with col1: ciudad = st.text_input("UBICACION [CIUDAD]", "Escribe la ciudad, localidad...")
 with col2: proyecto = st.text_input("NOMBRE DEL PROYECTO", "Escribe el nombre del proyecto...")
 
 st.markdown("---")
 
-st.markdown("**INPUT_DATA [ PLANTILLAS BASE ]**")
+st.markdown("**PLANTILLAS BASE [ SUBE TUS ARCHIVOS EN BLANCO PRECONFIGURADOS. EJEMPLO: UN DWG CON LAYERS, CALIDAD DE LÍNEA, BLOQUES... ]**")
 
 # --- FILA 1: CAD / BIM / 3D ---
 c1, c2, c3 = st.columns(3)
@@ -199,7 +199,7 @@ with c6: plantilla_docx = st.file_uploader("WORD (.DOCX)", type=["docx"])
 
 st.markdown("---")
 
-st.markdown("**MODULOS ACTIVOS [ EJECUTIVO ]**")
+st.markdown("**PARTIDAS ACTIVAS [ SE GENERARÁ UNA CARPETA CON CADA UNA DE LAS PARTIDAS MOSTRADAS: ]**")
 seleccion = st.multiselect("Disciplinas:", options=orden_original, default=orden_original, label_visibility="collapsed")
 
 st.markdown("---")
